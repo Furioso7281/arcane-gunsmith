@@ -1,0 +1,18 @@
+{
+  "item.arcane_gunsmith.gunsmith_pendant": "枪匠吊坠",
+  "item.arcane_gunsmith.gunsmith_pendant_frame": "枪匠吊坠框架",
+  "item.arcane_gunsmith.gunsmith_pendant.desc": "以杖端与杖柄决定容量与耗魔；嵌入法杖核心后，每次开枪消耗吊坠内的魔力释放核心法术。",
+  "curios.identifier.gunsmith_pendant": "枪匠吊坠",
+  "curios.modifiers.gunsmith_pendant": "佩戴于枪匠吊坠槽时：",
+  "tooltip.arcane_gunsmith.pendant.empty": "未镶嵌法杖核心",
+  "tooltip.arcane_gunsmith.pendant.hint": "手持时按「切换法杖核心」键呼出镶嵌界面",
+  "tooltip.arcane_gunsmith.pendant.focus": "镶嵌的核心：%s",
+  "tooltip.arcane_gunsmith.pendant.spell": "核心已镌刻法术：开枪时消耗魔力释放",
+  "tooltip.arcane_gunsmith.pendant.cast": "需佩戴在枪匠吊坠饰品槽中才会随开枪施法",
+  "tooltip.arcane_gunsmith.pendant.slot": "可佩戴在「%s」饰品槽",
+  "tooltip.arcane_gunsmith.pendant.parts": "杖端：%s ｜ 杖柄：%s",
+  "tooltip.arcane_gunsmith.pendant.capacity": "魔力容量：每原质 %s 点",
+  "tooltip.arcane_gunsmith.pendant.regen": "自充能：每原质每秒 %s 点（佩戴时）",
+  "tooltip.arcane_gunsmith.msg.no_vis": "魔力不足，本次未施法",
+  "tooltip.arcane_gunsmith.pendant.assemble": "工作台中与任意杖端 + 杖柄一起可重铸"
+}

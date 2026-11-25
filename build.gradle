@@ -1,0 +1,94 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'io.github.furioso7281'
+version = '1.1.1'
+
+base {
+    archivesName = 'arcane_gunsmith'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    // net.neoforged:minecraft-dependencies is only published as Gradle module metadata, and the
+    // canonical maven.neoforged.net/mojang-meta/ endpoint is not reachable from some networks
+    // (including the one this mod was developed on). NeoForged's own CDN mirror serves it.
+    maven {
+        name = 'MojangMetaCDN'
+        url = 'https://neoforged.forgecdn.net/mojang-meta/'
+        metadataSources {
+            gradleMetadata()
+        }
+        content {
+            includeModule('net.neoforged', 'minecraft-dependencies')
+        }
+    }
+    // NeoForged publishes byte-identical artifacts on its CDN; using it keeps builds working on
+    // networks where maven.neoforged.net is blocked or slow.
+    maven {
+        name = 'NeoForgedCDN'
+        url = 'https://neoforged.forgecdn.net/releases'
+    }
+    // Optional mirror for users in mainland China.
+    maven {
+        name = 'Aliyun'
+        url = 'https://maven.aliyun.com/repository/public'
+    }
+    mavenCentral()
+}
+
+// ModDevGradle injects maven.neoforged.net itself. Drop it: on blocked networks every miss costs
+// a TCP timeout, and the CDN mirror above serves the same coordinates.
+afterEvaluate {
+    repositories.removeAll { repo ->
+        repo instanceof MavenArtifactRepository && repo.url.toString().contains('maven.neoforged.net')
+    }
+}
+
+neoForge {
+    version = '21.1.267'
+}
+
+// Compile-only references. The mod never bundles other mods, and the jars are not redistributed
+// with this repository (Thaumaturge is All Rights Reserved, TaCZ is GPL3 / CC BY-NC-ND 4.0).
+// See libs/README.md for the exact files and their SHA-1 checksums.
+def apiLibs = fileTree(dir: layout.projectDirectory.dir('libs'), include: [
+        'tacz-1.2.0-hotfix.jar',
+        'thaumaturge-1.1.0.jar',
+        'curios-9.5.1.jar',
+        'lithostitched-1.8.1.jar'
+])
+
+def requiredLibs = ['tacz-1.2.0-hotfix.jar', 'thaumaturge-1.1.0.jar', 'curios-9.5.1.jar']
+
+dependencies {
+    compileOnly apiLibs
+}
+
+tasks.named('compileJava') {
+    doFirst {
+        def missing = requiredLibs.findAll { !file("libs/${it}").exists() }
+        if (!missing.isEmpty()) {
+            throw new GradleException(
+                    "Missing compile-time dependencies: ${missing.join(', ')}.\n" +
+                    "Put them into libs/ — see libs/README.md for versions and SHA-1 checksums.")
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

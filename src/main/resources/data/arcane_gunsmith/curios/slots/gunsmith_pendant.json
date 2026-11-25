@@ -1,0 +1,8 @@
+{
+  "order": 250,
+  "size": 1,
+  "icon": "arcane_gunsmith:slot/empty_gunsmith_pendant_slot",
+  "validators": [
+    "curios:tag"
+  ]
+}

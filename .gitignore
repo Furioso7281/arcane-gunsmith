@@ -1,0 +1,22 @@
+# Gradle / build output
+build/
+.gradle/
+out/
+
+# Local development run directory
+run/
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Release artifacts (published as GitHub Release assets, not source)
+dist/
+
+# Third-party compile-time dependencies: not redistributable, see libs/README.md
+libs/*.jar
+!libs/README.md

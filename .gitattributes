@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# Windows launchers must keep CRLF; POSIX launcher must keep LF.
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# Binary assets
+*.png binary
+*.jar binary
+*.ogg binary

@@ -1,0 +1,18 @@
+{
+  "item.arcane_gunsmith.gunsmith_pendant": "Gunsmith Pendant",
+  "item.arcane_gunsmith.gunsmith_pendant_frame": "Gunsmith Pendant Frame",
+  "item.arcane_gunsmith.gunsmith_pendant.desc": "Caps and rods decide its vis capacity and costs. With an inscribed focus socketed, each gun shot spends the pendant's vis to cast the spell.",
+  "curios.identifier.gunsmith_pendant": "Gunsmith Pendant",
+  "curios.modifiers.gunsmith_pendant": "While worn in the Gunsmith Pendant slot:",
+  "tooltip.arcane_gunsmith.pendant.empty": "No wand focus socketed",
+  "tooltip.arcane_gunsmith.pendant.hint": "Hold it and press the 'Change Focus' key to open the socketing UI",
+  "tooltip.arcane_gunsmith.pendant.focus": "Socketed focus: %s",
+  "tooltip.arcane_gunsmith.pendant.spell": "Inscribed spell: released on gun shots using the pendant's vis",
+  "tooltip.arcane_gunsmith.pendant.cast": "Must be worn in the Gunsmith Pendant curio slot to cast",
+  "tooltip.arcane_gunsmith.pendant.slot": "Fits the '%s' curio slot",
+  "tooltip.arcane_gunsmith.pendant.parts": "Cap: %s | Rod: %s",
+  "tooltip.arcane_gunsmith.pendant.capacity": "Vis capacity: %s per primal aspect",
+  "tooltip.arcane_gunsmith.pendant.regen": "Self-charging: %s vis per aspect per second (while worn)",
+  "tooltip.arcane_gunsmith.msg.no_vis": "Not enough vis - the shot was not enchanted",
+  "tooltip.arcane_gunsmith.pendant.assemble": "Recast in a crafting table with any wand cap + wand rod"
+}

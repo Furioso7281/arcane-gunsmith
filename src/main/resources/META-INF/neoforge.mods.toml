@@ -1,0 +1,52 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "arcane_gunsmith"
+version = "1.1.1"
+displayName = "奥法枪匠 (Arcane Gunsmith)"
+authors = "Furioso7281"
+description = '''
+A TaCZ x Thaumaturge bridge: craft a Gunsmith Pendant, socket an inscribed wand focus into it with
+Thaumaturge's own focus key, wear it in its dedicated Curios slot, and every gun shot releases the
+inscribed spell without spending vis.
+'''
+
+[[dependencies.arcane_gunsmith]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.267,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.arcane_gunsmith]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.arcane_gunsmith]]
+modId = "tacz"
+type = "required"
+versionRange = "[1.2.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.arcane_gunsmith]]
+modId = "thaumaturge"
+type = "required"
+versionRange = "[1.1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.arcane_gunsmith]]
+modId = "curios"
+type = "required"
+versionRange = "[9.5.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "arcane_gunsmith.mixins.json"

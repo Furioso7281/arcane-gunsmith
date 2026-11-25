@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        // NeoForged's own CDN mirror serves byte-identical artifacts for the ModDevGradle plugin
+        // and the NeoForge toolchain; it is used first so builds also work where
+        // maven.neoforged.net is unreachable.
+        maven {
+            name = 'NeoForgedCDN'
+            url = 'https://neoforged.forgecdn.net/releases'
+        }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+    // The foojay toolchain resolver is intentionally absent: the build pins a Java 21 toolchain
+    // that is expected to be installed locally.
+}
+
+rootProject.name = 'arcane_gunsmith'

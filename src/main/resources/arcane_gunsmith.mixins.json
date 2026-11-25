@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.xkmc.arcanegunsmith.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "CasterHudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
