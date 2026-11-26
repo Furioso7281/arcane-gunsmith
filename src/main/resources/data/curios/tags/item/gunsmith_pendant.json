@@ -1,6 +1,17 @@
 {
   "replace": false,
   "values": [
-    "arcane_gunsmith:gunsmith_pendant"
+    "arcane_gunsmith:crude_pendant",
+    "arcane_gunsmith:common_pendant",
+    "arcane_gunsmith:flame_pendant",
+    "arcane_gunsmith:earth_pendant",
+    "arcane_gunsmith:gale_pendant",
+    "arcane_gunsmith:tide_pendant",
+    "arcane_gunsmith:order_pendant",
+    "arcane_gunsmith:chaos_pendant",
+    "arcane_gunsmith:arcane_pendant",
+    "arcane_gunsmith:void_pendant",
+    "arcane_gunsmith:origin_pendant",
+    "arcane_gunsmith:supreme_pendant"
   ]
 }

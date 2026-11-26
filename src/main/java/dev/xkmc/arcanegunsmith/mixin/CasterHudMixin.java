@@ -1,6 +1,7 @@
 package dev.xkmc.arcanegunsmith.mixin;
 
 import dev.xkmc.arcanegunsmith.client.CasterHudPick;
+import dev.xkmc.arcanegunsmith.client.PendantHud;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.item.ItemStack;
@@ -34,5 +35,15 @@ public abstract class CasterHudMixin {
     )
     private static ItemStack arcane_gunsmith$mainHandOrPendant(LocalPlayer player) {
         return CasterHudPick.pickHeldOrCurio(player);
+    }
+
+    @Redirect(
+            method = "renderDial",
+            at = @At(value = "INVOKE",
+                    target = "Lcom/leclowndu93150/thaumaturge/content/wands/WandVisHelper;getMaxVis(Lnet/minecraft/world/item/ItemStack;)I"),
+            require = 0
+    )
+    private static int arcane_gunsmith$maxVis(ItemStack stack) {
+        return PendantHud.maxVis(stack);
     }
 }

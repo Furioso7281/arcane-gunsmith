@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CEC",
+    "ENE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "type": "neoforge:components",
+      "items": "thaumaturge:essentia_crystal",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        }
+      },
+      "strict": false
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "N": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "id": "arcane_gunsmith:earth_pendant",
+    "count": 1
+  }
+}

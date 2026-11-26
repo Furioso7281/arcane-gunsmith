@@ -4,11 +4,12 @@ import com.mojang.logging.LogUtils;
 import dev.xkmc.arcanegunsmith.client.PendantColors;
 import dev.xkmc.arcanegunsmith.content.AGConfig;
 import dev.xkmc.arcanegunsmith.content.AGItems;
-import dev.xkmc.arcanegunsmith.content.AGRecipes;
+
 import dev.xkmc.arcanegunsmith.content.PendantCasting;
 import dev.xkmc.arcanegunsmith.content.PendantCommands;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -32,7 +33,7 @@ public class ArcaneGunsmith {
 
     public ArcaneGunsmith(IEventBus modBus, ModContainer container) {
         AGItems.register(modBus);
-        AGRecipes.register(modBus);
+
         AGConfig.init(container);
         modBus.addListener(ArcaneGunsmith::onCreativeTab);
         if (FMLEnvironment.dist == Dist.CLIENT) {
@@ -53,7 +54,9 @@ public class ArcaneGunsmith {
     private static void onCreativeTab(BuildCreativeModeTabContentsEvent event) {
         boolean thaumaturgeTab = "thaumaturge".equals(event.getTabKey().location().getNamespace());
         if (thaumaturgeTab || event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-            event.accept(new ItemStack(AGItems.GUNSMITH_PENDANT.get()));
+            for (Item item : AGItems.pendantItems()) {
+                event.accept(new ItemStack(item));
+            }
         }
     }
 }

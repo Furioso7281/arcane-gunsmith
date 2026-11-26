@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CEC",
+    "ENE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:echo_shard"
+    },
+    "E": {
+      "item": "thaumaturge:void_seed"
+    },
+    "N": {
+      "item": "arcane_gunsmith:arcane_pendant"
+    }
+  },
+  "result": {
+    "id": "arcane_gunsmith:void_pendant",
+    "count": 1
+  }
+}

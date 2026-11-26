@@ -1,7 +1,7 @@
 package dev.xkmc.arcanegunsmith.client;
 
 import com.leclowndu93150.thaumaturge.api.casters.FocusCaster;
-import dev.xkmc.arcanegunsmith.content.AGItems;
+import dev.xkmc.arcanegunsmith.content.TieredPendantItem;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.item.ItemStack;
@@ -14,8 +14,8 @@ import java.util.Optional;
  *
  * <p>Thaumaturge decides whether to draw the vis HUD by checking if the main or off hand holds a
  * {@link FocusCaster}; the pendant is a FocusCaster but lives in a Curios slot. These helpers let the
- * HUD pick the worn pendant when neither hand holds a caster, so the same vanila wand HUD logic
- * (dial / left HUD gauge, aspect bars, focus cost marks) is reused unchanged.
+ * HUD pick the worn pendant when neither hand holds a caster, so the same wand HUD logic (dial / left
+ * HUD gauge, aspect bars, focus cost marks) is reused unchanged.
  */
 public final class CasterHudPick {
     private CasterHudPick() {
@@ -23,7 +23,7 @@ public final class CasterHudPick {
 
     private static Optional<ItemStack> wornPendant(LocalPlayer player) {
         return CuriosApi.getCuriosInventory(player)
-                .flatMap(handler -> handler.findFirstCurio(stack -> stack.getItem() == AGItems.GUNSMITH_PENDANT.get()))
+                .flatMap(handler -> handler.findFirstCurio(stack -> stack.getItem() instanceof TieredPendantItem))
                 .map(result -> result.stack());
     }
 

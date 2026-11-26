@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "arcane_gunsmith"
-version = "1.1.1"
+version = "2.1.0"
 displayName = "奥法枪匠 (Arcane Gunsmith)"
 authors = "Furioso7281"
 description = '''

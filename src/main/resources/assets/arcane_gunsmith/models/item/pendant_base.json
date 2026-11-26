@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arcane_gunsmith:item/pendant_ring",
+    "layer1": "arcane_gunsmith:item/pendant_center"
+  }
+}

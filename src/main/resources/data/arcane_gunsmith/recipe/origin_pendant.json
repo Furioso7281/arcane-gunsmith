@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CEC",
+    "ENE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "thaumaturge:ingot_void"
+    },
+    "E": {
+      "item": "thaumaturge:eldritch_eye"
+    },
+    "N": {
+      "item": "arcane_gunsmith:void_pendant"
+    }
+  },
+  "result": {
+    "id": "arcane_gunsmith:origin_pendant",
+    "count": 1
+  }
+}

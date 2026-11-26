@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CEC",
+    "ENE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:ghast_tear"
+    },
+    "E": {
+      "item": "thaumaturge:ingot_thaumium"
+    },
+    "N": {
+      "item": "arcane_gunsmith:common_pendant"
+    }
+  },
+  "result": {
+    "id": "arcane_gunsmith:arcane_pendant",
+    "count": 1
+  }
+}

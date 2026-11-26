@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GTF",
+    "SVS",
+    "EOC"
+  ],
+  "key": {
+    "G": {
+      "item": "arcane_gunsmith:gale_pendant"
+    },
+    "T": {
+      "item": "arcane_gunsmith:tide_pendant"
+    },
+    "F": {
+      "item": "arcane_gunsmith:flame_pendant"
+    },
+    "E": {
+      "item": "arcane_gunsmith:earth_pendant"
+    },
+    "O": {
+      "item": "arcane_gunsmith:order_pendant"
+    },
+    "C": {
+      "item": "arcane_gunsmith:chaos_pendant"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "V": {
+      "item": "arcane_gunsmith:void_pendant"
+    }
+  },
+  "result": {
+    "id": "arcane_gunsmith:supreme_pendant",
+    "count": 1
+  }
+}
